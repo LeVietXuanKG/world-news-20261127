@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261127/LeVietXuanKG/world-news-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 [![reward](https://make.fun/badge/news-image-20261127/LeVietXuanKG/world-news-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
-One-day illustrated world news front page for **Friday, 27 November 2026** (`1024x1024` lossless PNG, `539 KB`): six bespoke mid-century editorial gouache hero panels, an 18-pin Global Story Map across 8 regions, 12 verified global wire dispatches (Middle East, Europe, Americas, Latin America, Africa, East & South Asia, Oceania, Climate, Trade & Space), and a 24-hour UTC timeline.
+One-day illustrated world news broadsheet for **Friday, 27 November 2026** (`1024x1024` lossless PNG): **25 strictly Friday 27 Nov 2026 UTC live-verified stories** across all 6 global regions, 11 bespoke editorial illustrations (gouache + custom vector data scenes), "The Day in Numbers" sidebar, epistemic badges (`OFFICIAL`, `REPORTED`, `CLAIM`, `ONGOING`), 24h UTC timeline, non-overlapping World Story Map, and explicit `DATE CHECK` audit excluding earlier-day carryovers.
 
 ## Run it
 
